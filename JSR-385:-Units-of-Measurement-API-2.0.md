@@ -1,2 +1,8 @@
+# Erstellen des Wertes einer physikalischen Größe
+```
+ServiceProvider provider = ServiceProvider.current();
+QuantityFactory<Time> timeFactory = provider.getQuantityFactory(Time.class);
+Quantity<Time> tQuantity = StandardGalileitransformationService.timeFactory.create(t, Units.SECOND);
+```
 # Links
 * [Units of Measurement 2.1 Specification](https://jcp.org/aboutJava/communityprocess/mrel/jsr385/index.html)
