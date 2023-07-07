@@ -1,1 +1,1 @@
-bla
+* Die Controllerklasse wird mit `@RestController` annotiert.
