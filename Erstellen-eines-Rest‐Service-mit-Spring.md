@@ -5,4 +5,4 @@
 public Ereignis transformiere(@RequestParam(value = "t") double t, @RequestParam(value = "x") double x, 
    @RequestParam(value = "v") double v)
 ```
-* Jeder Parameter der Methode, mit welcher der Response generiert wird, wird mit RequestParam annotiert
+* Jeder Parameter der Methode, mit welcher der Response generiert wird, wird mit `@RequestParam` annotiert. Dadurch bindet man die Request-Parameter an Java-Variablen.
