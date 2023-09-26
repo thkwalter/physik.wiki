@@ -1,1 +1,1 @@
-aaa
+* Generische Methoden ermöglichen die Verwendung von Typparametern in der Parameterliste und im Rückgabewert.
