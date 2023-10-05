@@ -3,5 +3,4 @@
 
     * `public static <T> Iterator<T> emptyIterator()`
     * `public static <T> List<T> singletonList(T o)`
-    * `static <T> boolean
- replaceAll(List<T> list, T oldVal, T newVal)`
+    * `public static <T> boolean replaceAll(List<T> list, T oldVal, T newVal)`
