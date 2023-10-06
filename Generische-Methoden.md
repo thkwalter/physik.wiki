@@ -11,3 +11,7 @@
       Double d = 4.3;
       List<Double> doubeList = Collections.<Double>singeltonList(d);
 
+* Aufgrund der Typ-Deduktion des Compilers kann der Aufruf aber auch einfach folgendermaßen geschrieben werden
+
+      Double d = 4.3;
+      List<Double> doubeList = Collections.singeltonList(d);
