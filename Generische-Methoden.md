@@ -1,3 +1,4 @@
+* Statische und nicht-statische Methoden sowie Konstruktoren können durch die Angabe eines oder mehrerer Typparameter in generische Methoden verwandelt werden. 
 * Generische Methoden ermöglichen die Verwendung von Typparametern in der Parameterliste und im Rückgabewert.
 * Die Syntax schreibt vor, dass die Liste der Typparameter in spitze Klammern eingeschlossen werden muss. Dieses Konstrukt aus spitzen Klammern muss vor dem Rückgabewert in die Methodensignatur eingefügt werden.
 * Folgende Beispiele für generische Methoden stammen aus der Klasse `java.util.Collections`
