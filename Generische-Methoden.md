@@ -3,7 +3,7 @@
 * Statische und nicht-statische Methoden sowie Konstruktoren können durch die Angabe eines oder mehrerer Typparameter in generische Methoden verwandelt werden. 
 * Generische Methoden ermöglichen die Verwendung von Typparametern in der Parameterliste und im Rückgabewert.
 * Die Parametrisierung sollte so lokal wie möglich gehalten werden. Falls es möglich ist, sollte man daher eine generische Methode schreiben statt eine Klasse zu parametrisieren.
-* Da statische Methoden nicht auf Instanzvariablen zugreifen können, werden statische Methoden besonders häufig als generische Methoden geschrieben,
+* Da statische Methoden nicht auf die Typparameter der umgebenden Klasse zugreifen können, werden statische Methoden besonders häufig als generische Methoden geschrieben,
 
 # Syntax
 
