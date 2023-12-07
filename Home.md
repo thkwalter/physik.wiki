@@ -2,7 +2,7 @@
 `java -jar galileitransformation-service-0.1.jar`
 
 ### Aufrufen des Galileitransformation-Service
-`http://localhost:8080/transformiere?t=-2&x=3&v=1`
+`http://localhost:8080/transformiere?tMasszahl=1&tEinheit=s&xMasszahl=2&xEinheit=m&vMasszahl=3&vEinheit=m/s`
 
 ### Der Galileitransformation-Service antwortet im JSON-Format
-`{"x":5.0,"t":-2.0}`
+`{"t":1.0,"x":-1.0}`
