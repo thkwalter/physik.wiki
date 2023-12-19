@@ -6,3 +6,4 @@ public Ereignis transformiere(@RequestParam(value = "t") double t, @RequestParam
    @RequestParam(value = "v") double v)
 ```
 * Jeder Parameter der Methode, mit welcher der Response generiert wird, wird mit `@RequestParam` annotiert. Dadurch bindet man die Request-Parameter an Java-Variablen.
+* Das von der Methode zurückgegebene Objekt wird automatisch mit Hilfe der Jackson-Bibliothek in JSON umgewandelt.
