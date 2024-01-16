@@ -1,1 +1,2 @@
-* Generische Typen besitzen einen formalen Typparameter
+* **Generische Typen** besitzen einen formalen **Typparameter**.
+* Ein **parametrisierter Typ** entsteht, indem man den formalen Typparameter eines generischen Typs durch ein konkretes **Typargument** ersetzt.
