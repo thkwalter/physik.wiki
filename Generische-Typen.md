@@ -5,3 +5,5 @@
 * Ein **parametrisierter Typ** entsteht, indem man den formalen Typparameter eines generischen Typs durch ein konkretes **Typargument** ersetzt. Beispiel
 
       List<String>
+
+* Als Typargument sind alle Referenztypen erlaubt, also z.B. auch Schnittstellen und Felder.
