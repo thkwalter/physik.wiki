@@ -1,0 +1,1 @@
+* Generische Typen besitzen einen formalen Typparameter
