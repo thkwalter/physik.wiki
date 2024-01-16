@@ -1,2 +1,7 @@
-* **Generische Typen** besitzen einen formalen **Typparameter**.
-* Ein **parametrisierter Typ** entsteht, indem man den formalen Typparameter eines generischen Typs durch ein konkretes **Typargument** ersetzt.
+* **Generische Typen** besitzen einen formalen **Typparameter**. Beispiel:
+    
+    List<E>
+
+* Ein **parametrisierter Typ** entsteht, indem man den formalen Typparameter eines generischen Typs durch ein konkretes **Typargument** ersetzt. Beispiel
+
+   List<String>
