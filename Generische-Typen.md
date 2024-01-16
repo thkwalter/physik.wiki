@@ -4,7 +4,7 @@
 
 * Ein **parametrisierter Typ** entsteht, indem man den formalen Typparameter eines generischen Typs durch ein konkretes **Typargument** ersetzt. Beispiel
 
-   List<String>
+      List<String>
 
       public static final <T> List<T> emptyList()
       public static <T> List<T> singletonList(T o)
