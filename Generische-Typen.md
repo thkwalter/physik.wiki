@@ -1,3 +1,4 @@
+# Einleitung
 * **Generische Typen** besitzen einen formalen **Typparameter**. Beispiel:
     
       List<E>
@@ -7,3 +8,6 @@
       List<String>
 
 * Als Typargument sind alle Referenztypen erlaubt, also z.B. auch Schnittstellen und Felder.
+* Parametrisierte Typen können in der gleichen Art verwendet werden wie alle anderen Typen.
+
+# Definition generischer Typen
