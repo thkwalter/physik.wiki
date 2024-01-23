@@ -11,3 +11,20 @@
 * Parametrisierte Typen können in der gleichen Art verwendet werden wie alle anderen Typen.
 
 # Definition generischer Typen
+
+* Beispiel der Definition eines generischen Typs:
+
+      public class MyGenericBean<T>
+      {
+      private T object;
+      
+      public T getObject()
+         {
+         return this.object;
+         }
+      
+      public void setObject(T object)
+         {
+         this.object = object;
+         }
+      }
