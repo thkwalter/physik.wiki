@@ -29,4 +29,24 @@
          }
       }
 
-* Manchmal muss man einschränken, welche Typargumente für einen bestimmten Typparameter eingesetzt werden dürfen. Beispiel:
+* Manchmal muss man einschränken, welche Typargumente für einen bestimmten Typparameter eingesetzt werden dürfen. Dies erreicht man mit Hilfe einer sog. Bounds-Klausel in der Typparameterangabe. Beispiel:
+
+      public class MyGenericBean<T extends IntSupplier>
+      {
+      private T object;
+      
+      public T getObject()
+         {
+         return this.object;
+         }
+
+      public void setObject(T object)
+         {
+         this.object = object;
+         }
+
+      public int getInt()
+         {
+         return this.object.getAsInt();
+         }
+      }
