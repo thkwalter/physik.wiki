@@ -50,3 +50,5 @@
          return this.object.getAsInt();
          }
       }
+
+  In diesem Beispiel soll die Methode `getAsInt()` aufgerufen werden, daher muss das Typargument die Schnittstelle `IntSupplier` implementieren.
