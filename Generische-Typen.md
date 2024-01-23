@@ -29,4 +29,4 @@
          }
       }
 
-* Manchmal ist es notwendig zu beschränken, welche Typargumente für einen bestimmten Typparameter eingesetzt werden dürfen. Beispiel:
+* Manchmal muss man einschränken, welche Typargumente für einen bestimmten Typparameter eingesetzt werden dürfen. Beispiel:
