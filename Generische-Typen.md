@@ -28,3 +28,5 @@
          this.object = object;
          }
       }
+
+* Manchmal ist es notwendig zu beschränken, welche Typargumente für einen bestimmten Typparameter eingesetzt werden dürfen. Beispiel:
