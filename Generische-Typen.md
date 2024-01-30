@@ -28,6 +28,18 @@
          this.object = object;
          }
       }
+  &nbsp;
+
+      public class Example1
+      {
+      public static void main(String[] args)
+         {
+         MyGenericBean<String> bean = new MyGenericBean<>();
+         bean.setObject("Hello World!");
+
+         System.out.println(bean.getObject());
+         }
+      }
 
 * Manchmal muss man einschränken, welche Typargumente für einen bestimmten Typparameter eingesetzt werden dürfen. Dies erreicht man mit Hilfe einer sog. Bounds-Klausel in der Typparameterangabe. Beispiel:
 
