@@ -77,3 +77,5 @@
 
 
   In diesem Beispiel soll die Methode `length()` der Schnittstelle `CharSequence` aufgerufen werden, daher muss das Typargument die Schnittstelle `CharSequence` implementieren.
+
+* Manchmal ist der Typ in der Bounds-Klausel selbst ein generischer Typ.
