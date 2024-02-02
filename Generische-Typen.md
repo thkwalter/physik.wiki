@@ -43,10 +43,10 @@
 
 * Manchmal muss man einschränken, welche Typargumente für einen bestimmten Typparameter eingesetzt werden dürfen. Dies erreicht man mit Hilfe einer sog. Bounds-Klausel in der Typparameterangabe. Beispiel:
 
-      public class MyGenericBean<T extends IntSupplier>
+      public class MyCharSequenceBean<T extends CharSequence>
       {
       private T object;
-      
+
       public T getObject()
          {
          return this.object;
@@ -57,10 +57,10 @@
          this.object = object;
          }
 
-      public int getInt()
+      public String toString()
          {
-         return this.object.getAsInt();
+         return "Die Zeichenfolge besteht aus " +  object.length() + " Zeichen.";
          }
-      }
 
-  In diesem Beispiel soll die Methode `getAsInt()` aufgerufen werden, daher muss das Typargument die Schnittstelle `IntSupplier` implementieren.
+
+  In diesem Beispiel soll die Methode `length()` der Klasse `CharSequence` aufgerufen werden, daher muss das Typargument die Schnittstelle `CharSequence` implementieren.
