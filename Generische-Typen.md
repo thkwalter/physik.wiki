@@ -61,6 +61,19 @@
          {
          return "Die Zeichenfolge besteht aus " +  object.length() + " Zeichen.";
          }
+  &nbsp;
+
+      public class Example2
+      {
+      public static void main(String[] args)
+         {
+         MyCharSequenceBean<String> bean = new MyCharSequenceBean<>();
+         bean.setObject("Hello World!");
+
+         System.out.println(bean.getObject());
+         System.out.println(bean);
+         }
+      }
 
 
   In diesem Beispiel soll die Methode `length()` der Klasse `CharSequence` aufgerufen werden, daher muss das Typargument die Schnittstelle `CharSequence` implementieren.
