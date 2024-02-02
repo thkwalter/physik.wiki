@@ -76,4 +76,4 @@
       }
 
 
-  In diesem Beispiel soll die Methode `length()` der Klasse `CharSequence` aufgerufen werden, daher muss das Typargument die Schnittstelle `CharSequence` implementieren.
+  In diesem Beispiel soll die Methode `length()` der Schnittstelle `CharSequence` aufgerufen werden, daher muss das Typargument die Schnittstelle `CharSequence` implementieren.
