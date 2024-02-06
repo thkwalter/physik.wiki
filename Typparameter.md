@@ -8,4 +8,12 @@
 
 # Syntax
 
-* TypeParameter :
+    TypeParameter : 
+       {Annotation} TypeIdentifier [TypeBound]
+
+    TypeBound : 
+       "extends" TypeVariable
+       "extends" ClassOrInterfaceType {AdditionalBound}
+
+    AdditionalBound :
+       "&" InterfaceType
