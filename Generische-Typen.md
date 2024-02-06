@@ -1,7 +1,11 @@
 # Einleitung
-* **Generische Typen** besitzen einen formalen **Typparameter**. Beispiel:
+* **Generische Typen** besitzen einen formalen **Typparameter**
     
       List<E>
+
+  oder eine kommaseparierte Aufzählung von Typparametern
+
+      Map<K,V>
 
 * Ein **parametrisierter Typ** entsteht, indem man den formalen Typparameter eines generischen Typs durch ein konkretes **Typargument** ersetzt. Beispiel
 
