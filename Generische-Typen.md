@@ -7,9 +7,10 @@
 
       Map<K,V>
 
-* Ein **parametrisierter Typ** entsteht, indem man den formalen Typparameter eines generischen Typs durch ein konkretes **Typargument** ersetzt. Beispiel
+* Ein **parametrisierter Typ** entsteht, indem man die formalen Typparameter eines generischen Typs durch konkrete **Typargumente** ersetzt. Beispiel
 
       List<String>
+      Map<String, Integer>
 
 * Als Typargument sind alle Referenztypen erlaubt, also z.B. auch Schnittstellen und Felder.
 * Parametrisierte Typen können in der gleichen Art verwendet werden wie alle anderen Typen.
