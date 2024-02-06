@@ -5,3 +5,7 @@
     * generischen Konstruktoren
 
   auftreten. 
+
+# Syntax
+
+* TypeParameter :
