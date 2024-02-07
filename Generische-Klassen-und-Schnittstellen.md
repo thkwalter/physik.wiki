@@ -1,5 +1,5 @@
 # Einleitung
-* Die allgemeine Syntax einer Klassendeklaratin lautet
+* Die allgemeine Syntax einer Klassendeklaration lautet
 
       NormalClassDeclaration :
          {ClassModifier} "class" TypeIdentifier [TypeParameters] [ClassExtends] [ClassImplements] [ClassPermits] 
