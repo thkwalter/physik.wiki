@@ -5,7 +5,7 @@
          {ClassModifier} "class" TypeIdentifier [TypeParameters] [ClassExtends] [ClassImplements] [ClassPermits] 
             ClassBody
 
-  Enthält eine Klassendeklaration [Typparameter](Typparameter) , so spricht man von einer **generischen Klasse**.
+  Enthält eine Klassendeklaration [Typparameter], so spricht man von einer **generischen Klasse**.
 
 * **Generische Typen** besitzen einen formalen **Typparameter**
     
