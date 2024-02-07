@@ -2,7 +2,8 @@
 * Die allgemeine Syntax einer Klassendeklaratin lautet
 
       NormalClassDeclaration 👍 
-        {ClassModifier} "class" TypeIdentifier [TypeParameters] [ClassExtends] [ClassImplements] [ClassPermits] ClassBody
+         {ClassModifier} "class" TypeIdentifier [TypeParameters] [ClassExtends] [ClassImplements] [ClassPermits] 
+            ClassBody
 
   Enthält eine Klassendeklaration Typpparameter, so spricht man von einer **generischen Klasse**.
 
