@@ -1,7 +1,7 @@
 # Einleitung
 * Die allgemeine Syntax einer Klassendeklaratin lautet
 
-      NormalClassDeclaration 👍 
+      NormalClassDeclaration :
          {ClassModifier} "class" TypeIdentifier [TypeParameters] [ClassExtends] [ClassImplements] [ClassPermits] 
             ClassBody
 
