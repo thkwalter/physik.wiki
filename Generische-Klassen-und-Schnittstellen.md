@@ -13,6 +13,8 @@
       TypeParameterList :
          TypeParameter {, TypeParameter }
 
+   Die Produktionsregeln für das Element `TypeParameter` finden sich auf der Wiki-Seite "[Typparameter](Typparameter)".
+
 * Enthält eine Klassendeklaration [Typparameter](Typparameter), so spricht man von einer **generischen Klasse**.
 
 * **Generische Typen** besitzen einen formalen **Typparameter**
