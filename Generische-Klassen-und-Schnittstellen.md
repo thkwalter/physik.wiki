@@ -17,6 +17,14 @@
 
 * Enthält eine Klassendeklaration [Typparameter](Typparameter), so spricht man von einer **generischen Klasse**.
 
+* Die allgemeine Syntax einer Schnittstellendeklaration lautet
+
+      NormalInterfaceDeclaration :
+         {interfaceModifier} "interface" TypeIdentifier [TypeParameters] [InterfaceExtends] [InterfacePermits] 
+            InterfaceBody
+
+* Enthält eine Schnittstellendeklaration [Typparameter](Typparameter), so spricht man von einer **generischen Schnittstelle**.
+
 * **Generische Typen** besitzen einen formalen **Typparameter**
     
       List<E>
