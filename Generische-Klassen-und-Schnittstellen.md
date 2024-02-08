@@ -5,10 +5,13 @@
          {ClassModifier} "class" TypeIdentifier [TypeParameters] [ClassExtends] [ClassImplements] [ClassPermits] 
             ClassBody
 
-  Die Produktionsregel für das Element `TypeParameters` lautet dabei
+  Die Produktionsregeln für das Element `TypeParameters` lauten dabei
 
       TypeParameters :
          "<" TypeParameterList ">" 
+
+      TypeParameterList :
+         TypeParameter {, TypeParameter }
 
 * Enthält eine Klassendeklaration [Typparameter](Typparameter), so spricht man von einer **generischen Klasse**.
 
