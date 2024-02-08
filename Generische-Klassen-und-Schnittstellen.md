@@ -5,7 +5,12 @@
          {ClassModifier} "class" TypeIdentifier [TypeParameters] [ClassExtends] [ClassImplements] [ClassPermits] 
             ClassBody
 
-  Enthält eine Klassendeklaration [Typparameter](Typparameter), so spricht man von einer **generischen Klasse**.
+  Die Produktionsregel für das Element `TypeParameters` lautet dabei
+
+      TypeParameters :
+         "<" TypeParameterList ">" 
+
+* Enthält eine Klassendeklaration [Typparameter](Typparameter), so spricht man von einer **generischen Klasse**.
 
 * **Generische Typen** besitzen einen formalen **Typparameter**
     
