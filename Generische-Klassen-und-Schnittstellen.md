@@ -66,6 +66,11 @@
 * Ein komplexes Beispiel
 
       public interface Quantity<Q extends Quantity<Q>>
-         {
-         ...
-         }
+      {
+      ...
+      }
+
+
+      public interface Time extends Quantity<Time> 
+      {
+      }
