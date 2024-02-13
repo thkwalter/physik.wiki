@@ -28,7 +28,9 @@
 # Parametrisierte Typen
 * Ein **parametrisierter Typ** besitzt die Syntax
 
-    TypeIdentifier 
+    TypeIdentifier TypeArguments
+
+  Dabei muss jedea Typargument der Bounds-Klausel des entsprechenden Typparameters genügen.
 
 # Definition generischer Typen
 
