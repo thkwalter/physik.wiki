@@ -34,7 +34,7 @@
 
 # Beispiele
 
-* 
+* Ein einfaches Beispiel
 
       public class MyGenericBean<T>
       {
@@ -63,4 +63,9 @@
          }
       }
 
-* 
+* Ein komplexes Beispiel
+
+      public interface Quantity<Q extends Quantity<Q>>
+         {
+         ...
+         }
