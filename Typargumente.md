@@ -2,3 +2,6 @@
 
     TypeArguments :
        "<" TypeArgumentList ">"
+
+    TypeArgumentList :
+       TypeArgument {"," TypeArgument}
