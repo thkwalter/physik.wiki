@@ -26,13 +26,9 @@
 * Enthält eine Schnittstellendeklaration [Typparameter](Typparameter), so spricht man von einer **generischen Schnittstelle**.
 
 # Parametrisierte Typen
-* Ein **parametrisierter Typ** entsteht, indem man die [Typparameter](Typparameter) eines generischen Typs durch konkrete **Typargumente** ersetzt. Beispiel
+* Ein **parametrisierter Typ** besitzt die Syntax
 
-      List<String>
-      Map<String, Integer>
-
-* Als Typargument sind alle Referenztypen erlaubt, also z.B. auch Felder.
-* Parametrisierte Typen können in der gleichen Art verwendet werden wie alle anderen Typen.
+    TypeIdentifier 
 
 # Definition generischer Typen
 
