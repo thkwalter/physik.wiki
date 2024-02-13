@@ -9,3 +9,10 @@
     TypeArgument :
        ReferenceType
        Wildcard
+
+    Wildcard :
+       {Annotation} "?" [WildcardBounds]
+
+    WildcardBounds :
+       "extends" ReferenceType
+       "super" ReferenceType
