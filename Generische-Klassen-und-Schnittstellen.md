@@ -30,7 +30,7 @@
 
       TypeIdentifier TypeArguments
 
-  Dabei muss jedea Typargument der Bounds-Klausel des entsprechenden Typparameters genügen.
+  Dabei muss der TypeIdentifier eine generische Klasse oder Schnittstelle bezeichnen und jedes Typargument der Bounds-Klausel des entsprechenden Typparameters genügen.
 
 # Definition generischer Typen
 
