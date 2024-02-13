@@ -1,4 +1,4 @@
-# Einleitung
+# Generische Klassen und Schnittstellen
 * Die allgemeine Syntax einer Klassendeklaration lautet
 
       NormalClassDeclaration :
@@ -25,6 +25,7 @@
 
 * Enthält eine Schnittstellendeklaration [Typparameter](Typparameter), so spricht man von einer **generischen Schnittstelle**.
 
+# Parametrisierte Typen
 * Ein **parametrisierter Typ** entsteht, indem man die [Typparameter](Typparameter) eines generischen Typs durch konkrete **Typargumente** ersetzt. Beispiel
 
       List<String>
