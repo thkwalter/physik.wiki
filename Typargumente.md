@@ -5,3 +5,7 @@
 
     TypeArgumentList :
        TypeArgument {"," TypeArgument}
+
+    TypeArgument :
+       ReferenceType
+       Wildcard
