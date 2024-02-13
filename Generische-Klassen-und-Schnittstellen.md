@@ -32,9 +32,9 @@
 
   Dabei muss der TypeIdentifier eine generische Klasse oder Schnittstelle bezeichnen und jedes Typargument der Bounds-Klausel des entsprechenden Typparameters genügen.
 
-# Definition generischer Typen
+# Beispiele
 
-* Beispiel der Definition eines generischen Typs:
+* 
 
       public class MyGenericBean<T>
       {
@@ -63,41 +63,4 @@
          }
       }
 
-* Manchmal muss man einschränken, welche Typargumente für einen bestimmten Typparameter eingesetzt werden dürfen. Dies erreicht man mit Hilfe einer sog. Bounds-Klausel in der Typparameterangabe. Beispiel:
-
-      public class MyCharSequenceBean<T extends CharSequence>
-      {
-      private T object;
-
-      public T getObject()
-         {
-         return this.object;
-         }
-
-      public void setObject(T object)
-         {
-         this.object = object;
-         }
-
-      public String toString()
-         {
-         return "Die Zeichenfolge besteht aus " +  object.length() + " Zeichen.";
-         }
-  &nbsp;
-
-      public class Example2
-      {
-      public static void main(String[] args)
-         {
-         MyCharSequenceBean<String> bean = new MyCharSequenceBean<>();
-         bean.setObject("Hello World!");
-
-         System.out.println(bean.getObject());
-         System.out.println(bean);
-         }
-      }
-
-
-  In diesem Beispiel soll die Methode `length()` der Schnittstelle `CharSequence` aufgerufen werden, daher muss das Typargument die Schnittstelle `CharSequence` implementieren.
-
-* Manchmal ist der Typ in der Bounds-Klausel selbst ein generischer Typ.
+* 
