@@ -5,7 +5,7 @@
          {ClassModifier} "class" TypeIdentifier [TypeParameters] [ClassExtends] [ClassImplements] [ClassPermits] 
             ClassBody
 
-  Die Produktionsregeln für das Element `TypeParameters` lauten dabei
+* Die Produktionsregeln für das Element `TypeParameters` lauten dabei
 
       TypeParameters :
          "<" TypeParameterList ">" 
