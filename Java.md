@@ -4,3 +4,8 @@
 
 # Ziel
 * Variablen explizit kennzeichnen, die nur aufgrund von Syntaxvorschriften deklariert worden sind, aber niemals verwendet werden
+
+
+# Pattern Matching for switch
+
+[JEP 441](https://openjdk.org/jeps/441)
