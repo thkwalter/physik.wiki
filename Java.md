@@ -9,7 +9,7 @@
 [JEP 456](https://openjdk.org/jeps/456)
 
 # Zusammenfassung
-* Die Sprache Java wird um namenlose Variablen und Muster erweitert, die verwendet werden können, wenn Variablendeklarationen bzw. eingebettete Muster durch die Syntax gefordert werden, obwohl die Variablen und Muster im Code nicht benutzt werden.
+* Die Sprache Java wird um namenlose Variablen und Muster erweitert. Diese können verwendet werden, wenn die Syntax eine Variablendeklaration bzw. ein eingebettetes Muster fordert, obwohl die Variable oder das Muster im Code nicht benutzt werden.
 
 
 # Pattern Matching for switch
