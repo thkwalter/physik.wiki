@@ -1,5 +1,6 @@
 # Sprachänderungen
 * Keine finalen Sprachänderungen in JDK 24
+* Keine finalen Sprachänderungen in JDK 23
 
 # Unnamed Variables & Patterns 
 
