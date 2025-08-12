@@ -1,3 +1,6 @@
+# Sprachänderungen
+* Keine finalen Sprachänderungen in JDK 24
+
 # Unnamed Variables & Patterns 
 
 [JEP 456](https://openjdk.org/jeps/456)
