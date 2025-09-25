@@ -1,8 +1,15 @@
 # Sprachänderungen
+* JDK 25: 
+  * Flexible Constructor Bodies
 * JDK 24: Keine finalen Sprachänderungen 
 * JDK 23: Keine finalen Sprachänderungen 
 * JDK 22: 
   * Unnamed Variables & Patterns
+
+# Flexible Constructor Bodies
+
+[JEP 513](https://openjdk.org/jeps/513)
+
 
 # Unnamed Variables & Patterns 
 
