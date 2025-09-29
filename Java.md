@@ -10,12 +10,14 @@
 
 [JEP 513](https://openjdk.org/jeps/513)
 
+## Zusammenfassung
+Im Rumpf eines Konstruktors dürfen Anweisungen vor einem expliziten Konstruktoraufruf, d. h. super(...) oder this(...), erscheinen. Solche Anweisungen dürfen sich nicht auf das im Aufbau befindliche Objekt beziehen, können jedoch dessen Felder initialisieren und andere sichere Berechnungen durchführen.
 
 # Unnamed Variables & Patterns 
 
 [JEP 456](https://openjdk.org/jeps/456)
 
-# Zusammenfassung
+## Zusammenfassung
 * Die Sprache Java wird um namenlose Variablen und Muster erweitert. Diese können verwendet werden, wenn die Syntax eine Variablendeklaration bzw. ein eingebettetes Muster fordert, obwohl die Variable oder das Muster im Code nicht benutzt werden.
 * Namenlose Variablen und Muster werden als Unterstrich notiert.
 
