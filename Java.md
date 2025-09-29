@@ -11,7 +11,8 @@
 [JEP 513](https://openjdk.org/jeps/513)
 
 ## Zusammenfassung
-Im Rumpf eines Konstruktors dürfen Anweisungen vor einem expliziten Konstruktoraufruf, d. h. super(...) oder this(...), erscheinen. Solche Anweisungen dürfen sich nicht auf das in Erzeugung befindliche Objekt beziehen, können jedoch dessen Felder initialisieren und andere sichere Berechnungen durchführen.
+* Im Rumpf eines Konstruktors dürfen Anweisungen vor einem expliziten Konstruktoraufruf, d. h. super(...) oder this(...), erscheinen. Solche Anweisungen dürfen sich nicht auf das in Erzeugung befindliche Objekt beziehen, können jedoch dessen Felder initialisieren und andere sichere Berechnungen durchführen.
+* Auf diese Weise können z.B. Argumente validiert werden, bevor der Konstruktor der Basisklasse aufgerufen wird.
 
 # Unnamed Variables & Patterns 
 
